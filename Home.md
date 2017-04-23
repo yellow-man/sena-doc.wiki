@@ -1,8 +1,5 @@
 # 運用関連
 
-- Subversion
-    - [[リポジトリ操作]]
-
 - iptables
     - [[iptablesルール設定]]
 
