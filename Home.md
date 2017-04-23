@@ -1,8 +1,5 @@
 # 運用関連
 
-- iptables
-    - [[iptablesルール設定]]
-
 - git
     - [[git tag打ち]]
 
